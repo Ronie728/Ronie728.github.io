@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-01",
   "source": "桌面端 Agent 检索 · 智能制造 / 数字孪生 · 双周更新",
   "items": [
+    {
+      "id": "mg_2026-11-03_nvidia_ai-defined-fab-digital-twin",
+      "title": "AI Is Changing How Semiconductor Fabs Work — and Engineers Are Moving Faster Because of It",
+      "titleZh": "AI 正在重塑半导体晶圆厂运作模式，助力工程师提升工程效率",
+      "source": "NVIDIA Blog",
+      "category": "manufacturing",
+      "date": "2026-11-03",
+      "url": "https://blogs.nvidia.com/blog/ai-semiconductor-fabs/",
+      "abstract": "NVIDIA 11月3日博客提出AI定义晶圆厂：用加速仿真、学习型物理模型、AI智能体与数字孪生，把工程师以天计的分析压到分钟级。COMSOL借cuDSS使半导体多物理场仿真最高提速10倍，应用材料ACE+借PhysicsNeMo形貌仿真最高提速35倍，西门子把cuLitho集成进Calibre光刻软件使关键负载提速17倍；PhysicsNeMo还能把等离子体预测从数天降到毫秒。应用材料基于Omniverse构建物理精准的整厂数字孪生，部署前仿真物料流转、识别瓶颈、验证布局与运营策略。文章主张串成闭环：生产数据校准模型、模型评估变更，结果交回工程师决策，人仍主导把关。",
+      "keywords": [
+        "digital twin",
+        "AI-defined fab",
+        "accelerated simulation",
+        "physics AI",
+        "NVIDIA Omniverse"
+      ],
+      "readTime": 8,
+      "thumb": ""
+    },
     {
       "id": "mg_2026-10-19_siemens_nvidia-autonomous-factory-erlangen",
       "title": "Siemens partners with NVIDIA to advance AI-driven, autonomous factories",
